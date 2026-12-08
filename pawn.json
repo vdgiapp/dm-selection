@@ -1,0 +1,17 @@
+{
+  "user": "vdgiapp",
+  "repo": "dm-selection",
+  "name": "dm-selection",
+  "version": "2.0.0",
+  "description": "Dynamic model selection menus for SA-MP and open.mp, powered by PawnPlus.",
+  "entry": "dm-selection.inc",
+  "dependencies": [
+    "IllidanS4/PawnPlus"
+  ],
+  "builds": [
+    {
+      "name": "main",
+      "version": "3.10.10"
+    }
+  ]
+}
