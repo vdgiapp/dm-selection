@@ -6,7 +6,7 @@ This version is made by Giapp, a modified version of [this nearly original versi
 - Support [samp-textdraw-streamer](https://github.com/nexquery/samp-textdraw-streamer)
 
 ## IMAGES
-<img src="https://github.com/vdgiapp/mSelection/blob/main/image.png">
+![image](image.png)
 
 ## INSTALLATION
 Include in your code and begin using the library:
